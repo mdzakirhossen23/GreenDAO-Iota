@@ -4,6 +4,7 @@
 </div>
 
 
+
 # GreenDAO
 
 ## Introduction
@@ -53,6 +54,11 @@ This section focuses on where the core integration points live in the codebase s
 IOTA, Testnet, move, iota wallet, grape js, Next js, TypeScript, Javascript, CSS, SCSS
 
 
+## Architecture
+<div style="display:flex;flex-direction:column; align-items:center;">
+<img src="./public/Architecture.jpg">
+
+</div>
 
 
 ## Team info
